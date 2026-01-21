@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 300px;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        padding: 16px;
+        background: #fdfdfd;
+        color: #333;
+      }
+      h1 { font-size: 18px; margin-top: 0; font-weight: 600; color: #1a1a1a; }
+      .btn {
+        display: block;
+        width: 100%;
+        border: none;
+        padding: 10px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+        font-size: 14px;
+        cursor: pointer;
+        font-weight: 500;
+        transition: background 0.2s;
+      }
+      .btn-primary { background: #2563eb; color: white; }
+      .btn-primary:hover { background: #1d4ed8; }
+      .btn-danger { background: #dc2626; color: white; }
+      .btn-danger:hover { background: #b91c1c; }
+      .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+      
+      #status { margin-top: 12px; font-size: 13px; color: #666; font-style: italic; }
+    </style>
+  </head>
+  <body>
+    <h1>Audio Transcriber</h1>
+    <p style="font-size:12px; color:#666; margin-bottom:16px;">Capture audio from the active tab.</p>
+    
+    <button id="startBtn" class="btn btn-primary">Start Capture</button>
+    <button id="stopBtn" class="btn btn-danger" disabled>Stop Capture</button>
+    
+    <div id="status">Ready</div>
+    
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+node_modules
+worker.bundle.js
+background.backup.js
+.DS_Store

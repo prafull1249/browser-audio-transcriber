@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Offscreen Audio Recorder</title>
+    <script src="offscreen.js"></script>
+    <style>
+      body { font-family: sans-serif; padding: 20px; }
+      .status { padding: 10px; border-radius: 4px; }
+      .recording { background-color: #ffebee; color: #c62828; }
+      .idle { background-color: #e8f5e9; color: #2e7d32; }
+    </style>
+  </head>
+  <body>
+    <!-- This document is hidden but can run full DOM/Web Audio APIs -->
+    <h2>Offscreen Audio Capture</h2>
+    <div id="status" class="status idle">Idle - Waiting for command...</div>
+    <div id="debug"></div>
+  </body>
+</html>
