@@ -38,7 +38,7 @@ npm install
 ### 2. Build the AI Worker
 The extension needs to bundle the transformers library into a single worker file.
 ```bash
-npx esbuild worker.js --bundle --outfile=worker.bundle.js --target=es2020
+npm run build
 ```
 
 ### 3. Load into Chrome
